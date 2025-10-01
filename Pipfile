@@ -1,0 +1,20 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+flutter = "*"
+django = "*"
+mangoengine = "*"
+djangorestframework = "*"
+python-dotenv = "*"
+pymongo = "*"
+mongoengine = "*"
+dnspython = "*"
+dart = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
